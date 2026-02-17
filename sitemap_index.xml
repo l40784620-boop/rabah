@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- الصفحة الرئيسية (الأعلى أولوية) -->
+  <url>
+    <loc>https://www.rabah.pro/</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- قسم المهارات -->
+  <url>
+    <loc>https://www.rabah.pro/#skills</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- قسم الشهادات -->
+  <url>
+    <loc>https://www.rabah.pro/#certs</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- قسم العمليات السيبرانية -->
+  <url>
+    <loc>https://www.rabah.pro/#cyber</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- قسم المشاريع -->
+  <url>
+    <loc>https://www.rabah.pro/#projects</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- المشروع المميز (تحليل أشعة الأسنان) -->
+  <url>
+    <loc>https://dentiscope.rabah.pro/</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- قسم التواصل -->
+  <url>
+    <loc>https://www.rabah.pro/#contact</loc>
+    <lastmod>2026-02-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
